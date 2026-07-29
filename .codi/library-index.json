@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "generatedAt": "2026-07-28T07:41:49.300755Z",
+  "libraries": [
+    {
+      "libraryId": "registry:adafruit/adafruit pwm servo driver library",
+      "name": "Adafruit PWM Servo Driver Library",
+      "version": "3.0.3",
+      "documentation": [
+        "lib/Adafruit_PWM_Servo_Driver_Library/README.md",
+        "lib/Adafruit_PWM_Servo_Driver_Library/keywords.txt",
+        "lib/Adafruit_PWM_Servo_Driver_Library/license.txt"
+      ],
+      "manifests": [
+        "lib/Adafruit_PWM_Servo_Driver_Library/library.properties"
+      ],
+      "publicHeaders": [
+        "lib/Adafruit_PWM_Servo_Driver_Library/Adafruit_PWMServoDriver.h"
+      ],
+      "examples": [
+        "lib/Adafruit_PWM_Servo_Driver_Library/examples/gpiotest/gpiotest.ino",
+        "lib/Adafruit_PWM_Servo_Driver_Library/examples/oscillator/oscillator.ino",
+        "lib/Adafruit_PWM_Servo_Driver_Library/examples/pwmtest/pwmtest.ino",
+        "lib/Adafruit_PWM_Servo_Driver_Library/examples/servo/servo.ino"
+      ],
+      "sourceFiles": [
+        "lib/Adafruit_PWM_Servo_Driver_Library/Adafruit_PWMServoDriver.cpp",
+        "lib/Adafruit_PWM_Servo_Driver_Library/Adafruit_PWMServoDriver.h"
+      ],
+      "symbols": [
+        "Adafruit_I2CDevice",
+        "Adafruit_PWMServoDriver",
+        "Clock",
+        "FREQUENCY_OSCILLATOR",
+        "MODE1_AI",
+        "MODE1_ALLCAL",
+        "MODE1_EXTCLK",
+        "MODE1_RESTART",
+        "MODE1_SLEEP",
+        "MODE1_SUB1",
+        "MODE1_SUB2",
+        "MODE1_SUB3",
+        "MODE2_INVRT",
+        "MODE2_OCH",
+        "MODE2_OUTDRV",
+        "MODE2_OUTNE_0",
+        "MODE2_OUTNE_1",
+        "PCA9685_ALLCALLADR",
+        "PCA9685_ALLLED_OFF_H",
+        "PCA9685_ALLLED_OFF_L",
+        "PCA9685_ALLLED_ON_H",
+        "PCA9685_ALLLED_ON_L",
+        "PCA9685_I2C_ADDRESS",
+        "PCA9685_LED0_OFF_H",
+        "PCA9685_LED0_OFF_L",
+        "PCA9685_LED0_ON_H",
+        "PCA9685_LED0_ON_L",
+        "PCA9685_MODE1",
+        "PCA9685_MODE2",
+        "PCA9685_PRESCALE",
+        "PCA9685_PRESCALE_MAX",
+        "PCA9685_PRESCALE_MIN",
+        "PCA9685_SUBADR1",
+        "PCA9685_SUBADR2",
+        "PCA9685_SUBADR3",
+        "PCA9685_TESTMODE",
+        "_ADAFRUIT_PWMServoDriver_H",
+        "at",
+        "begin",
+        "delay",
+        "getOscillatorFrequency",
+        "getPWM",
+        "if",
+        "read8",
+        "readPrescale",
+        "reset",
+        "setExtClk",
+        "setOscillatorFrequency",
+        "setOutputMode",
+        "setPWM",
+        "setPWMFreq",
+        "setPin",
+        "sleep",
+        "uint16_t",
+        "wakeup",
+        "write8",
+        "writeMicroseconds"
+      ],
+      "documentationContent": {
+        "lib/Adafruit_PWM_Servo_Driver_Library/README.md": "# Adafruit PCA9685 PWM Servo Driver Library ![Build Status](https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library/workflows/Arduino%20Library%20CI/badge.svg)\n\n\nThis is a library for our Adafruit 16-channel PWM & Servo driver, shield or FeatherWing\n\n<a href=\"https://www.adafruit.com/products/815\"><img src=\"https://cdn-shop.adafruit.com/970x728/815-04.jpg\" height=\"300\"/></a>\n\nPick one up today in the adafruit shop!\n  * https://www.adafruit.com/products/815\n  * https://www.adafruit.com/product/1411\n  * https://www.adafruit.com/product/2928\n\nThese drivers use I2C to communicate, 2 pins are required to interface.\n\nAdafruit invests time and resources providing this open source code, please support Adafruit and open-source hardware by purchasing products from Adafruit!\n\nWritten by Limor Fried/Ladyada  for Adafruit Industries. BSD license, check license.txt for more information. \n\nAll text above must be included in any redistribution\n",
+        "lib/Adafruit_PWM_Servo_Driver_Library/keywords.txt": "#######################################\n# Classes, datatypes (KEYWORD1)\n#######################################\n\nAdafruit_PWMServoDriver\tKEYWORD1\n\n#######################################\n# Methods and Functions (KEYWORD2)\n#######################################\n\nbegin\tKEYWORD2\nreset\tKEYWORD2\nsleep\tKEYWORD2\nwakeup\tKEYWORD2\nsetExtClk\tKEYWORD2\nsetPWMFreq\tKEYWORD2\nsetOutputMode\tKEYWORD2\ngetPWM\tKEYWORD2\nsetPWM\tKEYWORD2\nsetPin\tKEYWORD2\nreadPrescale\tKEYWORD2\nwriteMicroseconds\tKEYWORD2\nsetOscillatorFrequency\tKEYWORD2\ngetOscillatorFrequency\tKEYWORD2\n\n#######################################\n# Constants (LITERAL1)\n#######################################\nFREQUENCY_OSCILLATOR  LITERAL1\n",
+        "lib/Adafruit_PWM_Servo_Driver_Library/license.txt": "Software License Agreement (BSD License)\n\nCopyright (c) 2012, Adafruit Industries\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without\nmodification, are permitted provided that the following conditions are met:\n1. Redistributions of source code must retain the above copyright\nnotice, this list of conditions and the following disclaimer.\n2. Redistributions in binary form must reproduce the above copyright\nnotice, this list of conditions and the following disclaimer in the\ndocumentation and/or other materials provided with the distribution.\n3. Neither the name of the copyright holders nor the\nnames of its contributors may be used to endorse or promote products\nderived from this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS ''AS IS'' AND ANY\nEXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY\nDIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\n(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;\nLOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND\nON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS\nSOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+      },
+      "exampleContent": {}
+    }
+  ]
+}
