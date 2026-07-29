@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "libraries": [
+    {
+      "id": "registry:adafruit/adafruit pwm servo driver library",
+      "owner": "adafruit",
+      "name": "Adafruit PWM Servo Driver Library",
+      "version": "3.0.3",
+      "description": "Adafruit PWM Servo Driver Library",
+      "author": "Adafruit",
+      "frameworks": [
+        "arduino"
+      ],
+      "platforms": [
+        "*"
+      ],
+      "source": "registry",
+      "dependencySpec": "adafruit/Adafruit PWM Servo Driver Library@^3.0.3",
+      "installPath": "lib/Adafruit_PWM_Servo_Driver_Library",
+      "installedAt": "2026-07-28T07:41:49.171526Z",
+      "sourceUrl": "https://github.com/adafruit/Adafruit-PWM-Servo-Driver-Library.git"
+    }
+  ]
+}
